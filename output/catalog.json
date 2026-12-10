@@ -1,9 +1,12 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T14:36:39.619659+00:00",
+  "generated_at": "2026-12-10T18:27:57.426960+00:00",
   "generator": "scripts/update_ibm_catalog.py",
-  "refresh_status": "ok",
-  "refresh_errors": {},
+  "refresh_status": "partial",
+  "refresh_errors": {
+    "daeja_viewone_virtual": "HTTPError: failed to fetch https://delivery04.dhe.ibm.com/sar/CMA/OSA/0dx21/0/5.0.15_DAEJA_VIEWONE_IFIX006_Readme.htm: <urlopen error timed out>",
+    "iccsap": "ValueError: could not parse ICCSAP Java remediation level"
+  },
   "products": {
     "content_manager": {
       "available": {
@@ -18,7 +21,7 @@
         "Fix-pack comparison only; interim/security fixes are audited separately.",
         "Known FP5 baseline; this release-specific readme does not discover future fix packs."
       ],
-      "refreshed_at": "2026-12-08T14:36:39.619659+00:00",
+      "refreshed_at": "2026-12-10T18:27:57.426960+00:00",
       "target_mode": "pinned"
     },
     "content_navigator": {
@@ -35,7 +38,7 @@
         "The target is restricted to the installed 3.1.0 maintenance stream; no 3.2 major upgrade is inferred.",
         "Supersedence/cumulative semantics remain conservative until explicitly proven from IBM metadata."
       ],
-      "refreshed_at": "2026-12-08T14:36:39.619659+00:00",
+      "refreshed_at": "2026-12-10T18:27:57.426960+00:00",
       "download_url": "https://www.ibm.com/support/fixcentral/swg/selectFixes?parent=Enterprise%20Content%20Management&product=ibm/Other+software/Content+Navigator&release=3.1.0&platform=Linux&function=all",
       "target_mode": "pinned"
     },
@@ -53,7 +56,11 @@
         "IBM Daeja 26.0.0 is a newer release, but Patchwatch does not infer a major-version upgrade from a maintenance check."
       ],
       "refreshed_at": "2026-12-08T14:36:39.619659+00:00",
-      "target_mode": "pinned"
+      "target_mode": "pinned",
+      "refresh_error": {
+        "at": "2026-12-10T18:27:57.426960+00:00",
+        "message": "HTTPError: failed to fetch https://delivery04.dhe.ibm.com/sar/CMA/OSA/0dx21/0/5.0.15_DAEJA_VIEWONE_IFIX006_Readme.htm: <urlopen error timed out>"
+      }
     },
     "db2": {
       "available": {
@@ -70,7 +77,7 @@
         "IBM states that Db2 11.5.9 published updates are cumulative.",
         "Update numbers are not treated as chronological version numbers; IBM page order/most-recent marker is authoritative."
       ],
-      "refreshed_at": "2026-12-08T14:36:39.619659+00:00"
+      "refreshed_at": "2026-12-10T18:27:57.426960+00:00"
     },
     "ibm_java": {
       "available": {
@@ -83,7 +90,7 @@
       "source_url": "https://www.ibm.com/support/pages/ibm-sdk-java-technology-edition-refreshes",
       "ifx_audit": null,
       "notes": [],
-      "refreshed_at": "2026-12-08T14:36:39.619659+00:00"
+      "refreshed_at": "2026-12-10T18:27:57.426960+00:00"
     },
     "iccsap": {
       "available": {
@@ -118,7 +125,11 @@
           "evidence": "Operator-confirmed Fix Central package; additional prerequisites unverified",
           "supersedence": "not_assumed"
         }
-      ]
+      ],
+      "refresh_error": {
+        "at": "2026-12-10T18:27:57.426960+00:00",
+        "message": "ValueError: could not parse ICCSAP Java remediation level"
+      }
     },
     "websphere": {
       "available": {
@@ -132,7 +143,7 @@
         "WebSphere traditional fix packs are cumulative.",
         "CURRENT here means current fix-pack level only; interim fixes are audited separately."
       ],
-      "refreshed_at": "2026-12-08T14:36:39.619659+00:00",
+      "refreshed_at": "2026-12-10T18:27:57.426960+00:00",
       "download_url": "https://www.ibm.com/support/fixcentral/swg/selectFixes?parent=ibm%7EWebSphere&product=ibm/WebSphere/WebSphere+Application+Server&release=9.0.5.25&platform=Linux+64-bit,x86_64&function=all",
       "interim_fixes": [
         {
